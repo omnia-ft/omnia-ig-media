@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="x-apple-disable-message-reformatting">
+<title>The best fireworks are on the table</title>
+<style>
+body{margin:0;padding:0;background:#0a0d2b}
+table{border-collapse:collapse}
+img{border:0;display:block;outline:none;text-decoration:none}
+@media (max-width:620px){
+.container{width:100%!important}
+.px{padding-left:24px!important;padding-right:24px!important}
+.gr{padding-left:14px!important;padding-right:14px!important}
+.h1{font-size:30px!important;line-height:37px!important}
+}
+</style>
+</head>
+<body style="margin:0;padding:0;background:#0a0d2b;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#0a0d2b;font-size:1px;line-height:1px;">Happy New Year 2027 from all of us at OMNIA. كل عام وأنتم بخير&#8204;&nbsp;&#8204;&nbsp;&#8204;&nbsp;&#8204;&nbsp;&#8204;&nbsp;&#8204;&nbsp;&#8204;&nbsp;&#8204;&nbsp;</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#0a0d2b" style="background:#0a0d2b;"><tr><td align="center">
+<table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" bgcolor="#0a0d2b" style="width:600px;max-width:600px;background:#0a0d2b;">
+<tr><td style="font-size:0;line-height:0;"><a href="https://omniaft.com"><img src="https://cdn.shopify.com/s/files/1/0690/2798/7687/files/omnia-fireworks-2027-hero.jpg?v=1798709961" width="600" alt="Happy New Year 2027 from OMNIA. سنة سعيدة 2027" style="display:block;width:100%;max-width:600px;height:auto;color:#ffffff;font-family:Arial,Helvetica,sans-serif;font-size:26px;line-height:36px;font-weight:bold;text-align:center;"></a></td></tr>
+<tr><td class="px" align="center" style="padding:6px 44px 0;font-family:Arial,Helvetica,sans-serif;text-align:center;">
+<h1 class="h1" style="margin:0 0 10px;font-size:36px;line-height:44px;font-weight:bold;color:#ffffff;">The best fireworks<br>are on the table</h1>
+<p dir="rtl" style="margin:0 0 22px;font-family:Tahoma,Arial,sans-serif;font-size:22px;line-height:36px;font-weight:bold;color:#ffcf4d;">أجمل الألعاب النارية على المائدة</p>
+<p style="margin:0 0 14px;font-size:16px;line-height:26px;color:#d9dcf5;">Blue for Solán de Cabras water, gold for olive oil from Córdoba, green for olives. Thank you for being with us in 2026.</p>
+<p style="margin:0;font-size:16px;line-height:26px;color:#d9dcf5;">From all of us at OMNIA, we wish you and your family a happy and healthy 2027.</p>
+</td></tr>
+<tr><td class="px" align="center" style="padding:28px 44px 40px;"><a href="https://omniaft.com/collections/customers-always-choose" style="display:inline-block;background:#ffcf4d;color:#0a0d2b;font-family:Arial,Helvetica,sans-serif;font-size:17px;font-weight:bold;line-height:54px;padding:0 38px;border-radius:100px;text-decoration:none;">Set the table for 2027</a></td></tr>
+<tr><td class="gr" style="padding:0 34px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+<tr><td class="cd" width="50%" valign="top" style="padding:0 8px 26px;"><a href="https://omniaft.com/pages/solan-de-cabras" style="text-decoration:none;color:#ffffff;"><img src="https://cdn.shopify.com/s/files/1/0690/2798/7687/files/omnia-fireworks-2027-c1.jpg?v=1798709961" width="252" alt="Solán de Cabras sparkling and still water" style="display:block;width:100%;max-width:252px;height:auto;border:0;border-radius:20px;color:#ffffff;font-family:Arial,Helvetica,sans-serif;font-size:14px;"><span style="display:block;padding:13px 2px 0;font-family:Arial,Helvetica,sans-serif;font-size:17px;line-height:23px;font-weight:bold;color:#7cc8ff;">Solán de Cabras</span><span style="display:block;padding:3px 2px 0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;color:#c5c9ea;">Spanish mineral water, still and sparkling.</span></a></td><td class="cd" width="50%" valign="top" style="padding:0 8px 26px;"><a href="https://omniaft.com/collections/extra-virgin-olive-oils" style="text-decoration:none;color:#ffffff;"><img src="https://cdn.shopify.com/s/files/1/0690/2798/7687/files/omnia-fireworks-2027-c2.jpg?v=1798709961" width="252" alt="Rincón de la Subbética and Parqueoliva Serie Oro olive oils" style="display:block;width:100%;max-width:252px;height:auto;border:0;border-radius:20px;color:#ffffff;font-family:Arial,Helvetica,sans-serif;font-size:14px;"><span style="display:block;padding:13px 2px 0;font-family:Arial,Helvetica,sans-serif;font-size:17px;line-height:23px;font-weight:bold;color:#ffd35c;">Extra virgin olive oil</span><span style="display:block;padding:3px 2px 0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;color:#c5c9ea;">From the Almazaras de la Subbética mill in Córdoba.</span></a></td></tr>
+<tr><td class="cd" width="50%" valign="top" style="padding:0 8px 26px;"><a href="https://omniaft.com/collections/green-olives" style="text-decoration:none;color:#ffffff;"><img src="https://cdn.shopify.com/s/files/1/0690/2798/7687/files/omnia-fireworks-2027-c3.jpg?v=1798709961" width="252" alt="BRAVO Gordal and Manzanilla olives" style="display:block;width:100%;max-width:252px;height:auto;border:0;border-radius:20px;color:#ffffff;font-family:Arial,Helvetica,sans-serif;font-size:14px;"><span style="display:block;padding:13px 2px 0;font-family:Arial,Helvetica,sans-serif;font-size:17px;line-height:23px;font-weight:bold;color:#b4ec62;">BRAVO olives</span><span style="display:block;padding:3px 2px 0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;color:#c5c9ea;">Four kinds of green olives, in 1 kg jars.</span></a></td><td class="cd" width="50%" valign="top" style="padding:0 8px 26px;"><a href="https://omniaft.com/collections/sauces" style="text-decoration:none;color:#ffffff;"><img src="https://cdn.shopify.com/s/files/1/0690/2798/7687/files/omnia-fireworks-2027-c4.jpg?v=1798709961" width="252" alt="Choví cheddar sauce" style="display:block;width:100%;max-width:252px;height:auto;border:0;border-radius:20px;color:#ffffff;font-family:Arial,Helvetica,sans-serif;font-size:14px;"><span style="display:block;padding:13px 2px 0;font-family:Arial,Helvetica,sans-serif;font-size:17px;line-height:23px;font-weight:bold;color:#ffac5c;">Choví sauces</span><span style="display:block;padding:3px 2px 0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;color:#c5c9ea;">Cheddar and allioli, for dips and burgers.</span></a></td></tr>
+</table></td></tr>
+<tr><td id="arabic" class="px" dir="rtl" align="right" bgcolor="#121644" style="background:#121644;padding:38px 48px 8px;font-family:Tahoma,Arial,sans-serif;text-align:right;">
+<h2 style="margin:0 0 14px;font-size:26px;line-height:40px;color:#ffffff;">سنة سعيدة 2027</h2>
+<p style="margin:0 0 12px;font-size:16px;line-height:29px;color:#d9dcf5;">الأزرق لمياه سولان دي كابراس، والذهبي لزيت الزيتون من قرطبة، والأخضر للزيتون. شكرًا لأنكم كنتم معنا في 2026.</p>
+<p style="margin:0 0 22px;font-size:16px;line-height:29px;color:#d9dcf5;">من فريق أمنية لتجارة الأغذية، نتمنى لكم ولعائلاتكم سنة سعيدة ومليئة بالصحة.</p>
+<table role="presentation" dir="rtl" width="100%" cellpadding="0" cellspacing="0"><tr><td align="right" dir="rtl" style="padding:12px 0;border-top:1px solid #2b3170;font-family:Tahoma,Arial,sans-serif;font-size:15px;line-height:25px;color:#c5c9ea;text-align:right;"><a href="https://omniaft.com/ar/pages/solan-de-cabras" style="color:#7cc8ff;font-weight:bold;text-decoration:none;">مياه سولان دي كابراس</a><br>عادية وفوّارة</td></tr><tr><td align="right" dir="rtl" style="padding:12px 0;border-top:1px solid #2b3170;font-family:Tahoma,Arial,sans-serif;font-size:15px;line-height:25px;color:#c5c9ea;text-align:right;"><a href="https://omniaft.com/ar/collections/extra-virgin-olive-oils" style="color:#ffd35c;font-weight:bold;text-decoration:none;">زيت زيتون بكر ممتاز</a><br>من معصرة في قرطبة</td></tr><tr><td align="right" dir="rtl" style="padding:12px 0;border-top:1px solid #2b3170;font-family:Tahoma,Arial,sans-serif;font-size:15px;line-height:25px;color:#c5c9ea;text-align:right;"><a href="https://omniaft.com/ar/collections/green-olives" style="color:#b4ec62;font-weight:bold;text-decoration:none;">زيتون برافو</a><br>أربعة أنواع في برطمانات 1 كجم</td></tr><tr><td align="right" dir="rtl" style="padding:12px 0;border-top:1px solid #2b3170;font-family:Tahoma,Arial,sans-serif;font-size:15px;line-height:25px;color:#c5c9ea;text-align:right;"><a href="https://omniaft.com/ar/collections/sauces" style="color:#ffac5c;font-weight:bold;text-decoration:none;">صوصات تشوفي</a><br>شيدر وأليولي</td></tr></table>
+</td></tr>
+<tr><td class="px" align="center" bgcolor="#121644" style="background:#121644;padding:22px 48px 40px;"><a href="https://omniaft.com/ar/collections/customers-always-choose" style="display:inline-block;background:#ffcf4d;color:#0a0d2b;font-family:Tahoma,Arial,sans-serif;font-size:17px;font-weight:bold;line-height:54px;padding:0 38px;border-radius:100px;text-decoration:none;">جهّز مائدتك لعام 2027</a></td></tr>
+<tr><td class="px" align="center" style="padding:30px 48px;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:24px;color:#c5c9ea;text-align:center;">Hotel, restaurant or café? Order through our <a href="https://omniaft.com/pages/b2b-portal" style="color:#ffcf4d;font-weight:bold;">B2B Portal</a> or on <a href="https://wa.me/971547053283" style="color:#ffcf4d;font-weight:bold;">WhatsApp</a>.</td></tr>
+<tr><td class="px" align="center" bgcolor="#f3f3fa" style="background:#f3f3fa;padding:22px 36px;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:21px;color:#5a5f7d;">
+<strong style="color:#0a0d2b;">OMNIA Food Trading LLC</strong> · أمنية لتجارة الأغذية<br>Dubai, United Arab Emirates · <a href="https://omniaft.com" style="color:#0a0d2b;">omniaft.com</a><br>
+{{ unsubscribe_link }} / إلغاء الاشتراك</td></tr>
+</table>
+</td></tr></table>
+{{ open_tracking_block }}
+</body>
+</html>
